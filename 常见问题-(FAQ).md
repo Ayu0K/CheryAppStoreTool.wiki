@@ -46,6 +46,8 @@
 
   如果担心脚本的安全性，也可在 Windows 安全中心 > 防火墙和网络保护 中手动关闭专用网络和公用网络的防火墙。
 
+  > 在[源代码](https://github.com/Ayu0K/CheryAppStoreTool/tree/master/CheryAppStoreTool/Scripts)中获取防火墙规则脚本
+
 # Q: 安装Magisk模块后，第一次重启可以正常工作，后续重启卡第一屏很长时间，并且进入系统后Magisk管理器显示Magisk状态无法获取
 
 这种情况可能是模块冲突，或者是在启动过程中Magisk尝试挂载Ubuntu文件系统里面的挂载点，导致启动超时，跳过Magisk的初始化并强行进入系统（此时root仍然可用，切勿胡乱刷机）。请按以下步骤手动卸载模块：
